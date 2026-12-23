@@ -1,0 +1,7 @@
+{
+  "name": "ship-check",
+  "version": "0.1.0",
+  "description": "Read-only check of how a project is set up for AI agents: instructions, done gate, handoff, human sign-off and secret hygiene.",
+  "homepage": "https://www.shippingwithclaude.com/ship-check",
+  "license": "MIT"
+}
