@@ -12,11 +12,14 @@ It looks at five areas:
 
 ## Install
 
-In a Claude Code session (v2.1.337 or later), type:
+In a Claude Code session, add this repo as a plugin marketplace, then install the plugin:
 
 ```
-/plugin install T2-CISSP/ship-check
+/plugin marketplace add T2-CISSP/ship-check
+/plugin install ship-check@t2-ship-check
 ```
+
+In the VS Code panel, type `/plugin` on its own and use the screen it opens: add the marketplace `T2-CISSP/ship-check`, then install `ship-check`.
 
 Then, inside the project you want to check:
 
