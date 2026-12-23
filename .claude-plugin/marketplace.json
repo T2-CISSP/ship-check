@@ -1,0 +1,13 @@
+{
+  "name": "t2-ship-check",
+  "description": "Ship Check: a read-only check of how a project is set up for AI agents.",
+  "owner": {
+    "name": "PNW Technology LLC"
+  },
+  "plugins": [
+    {
+      "name": "ship-check",
+      "source": "./"
+    }
+  ]
+}
