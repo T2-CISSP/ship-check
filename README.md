@@ -40,6 +40,10 @@ Prefer a single file? Download `ship-check.md` from [shippingwithclaude.com/ship
 
 Read [`skills/ship-check/SKILL.md`](skills/ship-check/SKILL.md) before you install. It's the whole plugin.
 
+## Maintaining
+
+`skills/ship-check/SKILL.md` here and `public/downloads/ship-check.md` on shippingwithclaude.com are the same file. When either changes, change the other in the same release, so the plugin and the download never drift apart.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
